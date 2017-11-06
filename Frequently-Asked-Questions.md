@@ -1,5 +1,3 @@
-# Frequently Asked Questions:
-
 **Q: I upgraded to a new version and now my <Components, Orchestrations, Schemas, App References, etc.> don't deploy any more.  Why?**
 
 **A:** Some of the structures in the .btdfproj file changed in 5.0.12.  Please see the release notes page.

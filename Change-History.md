@@ -200,7 +200,7 @@
 * Fix for MSI creation failure when IncludeMessagingBindings is false and no PortBindings.xml exists (#6886)
 * Eliminate legacy *.deploy.include XmlPreprocess code in ServerDeploy.bat and ServerReDeploy.bat (#6888)
 
-# 5.0.17 (05/21/2010)
+## 5.0.17 (05/21/2010)
 * Create Add New Project wizard in Visual Studio to add a Deployment Framework project to a solution (#6572)
 * Fix UAC issue on Win2008/7 where the "deploy now" checkbox at the end of the server install wizard doesn't do anything (#6681)
 * Modify server deploy to use MSBuild 3.5 if it is present, otherwise 2.0 (#6702)
@@ -246,7 +246,7 @@
 
 ### 5.0.12 (03/15/2010)
 * POTENTIAL BREAKING CHANGE: See [issue #6134](http://biztalkdeployment.codeplex.com/WorkItem/View.aspx?WorkItemId=6134).  Comma-separated file lists in PropertyGroups have been converted to ItemGroups; the UseCustomDirs option has been removed (#6134)
-* Complete overhaul of support for BRE (see [issue #6084](http://biztalkdeployment.codeplex.com/WorkItem/View.aspx?WorkItemId=6084)
+* Complete overhaul of support for BRE (see [issue #6084](http://biztalkdeployment.codeplex.com/WorkItem/View.aspx?WorkItemId=6084))
 * Fix issue with ElementTunnel writing XML file as UTF-16 without byte order mark (#6112)
 * On the last page of the server MSI installer, add a checkbox to immediately launch the deployment script and a warning note that deployment is not complete
 * Automatically check the "accept license" checkbox in the server MSI installer (#6085) 

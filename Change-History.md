@@ -52,21 +52,23 @@
 * Documentation updates (#10618)
 * Break MSI Redist target into multiple targets
 * Install BizTalkDeploymentFramework.ServerExecute.targets to same location as other targets (#10585)
-** The following changes are also included in v5.6: **
-    * Add support for BizTalk 2013 R2 (#10635)
-    * Fix error during restart of clustered host instances (#10120)
-    * Add retry logic to TerminateServiceInstances (#10597)
-    * Make host instance restart output less verbose (#10574)
-    * Undeploy BRE policy/vocab files in reverse order (#10717)
-    * Add WCF-WebHttp XPaths to AdapterXPaths.txt (#10698)
-    * Fix issue with WixProjectFile with non-default filename (#10572)
-    * Change DeployPDBsToGac default to False to avoid host instance restart (#10577)
-    * Merge default install path into MSI vs. generated batch file (#10573)
-    * Fail MSI build if DefaultInstallDir value ends in backslash (#10573)
-    * Optimize XML in SettingsFileGenerator.xml (#10571)
-    * Change default location of settings spreadsheet to main project folder (#10564)
-    * Provide enhanced control over AppDomains within BizTalk (#10542)
-    * Make PackageComments property optional; remove ProductVersion from MSI product name (#10578)
+
+**The following changes are also included in v5.6:**
+
+* Add support for BizTalk 2013 R2 (#10635)
+* Fix error during restart of clustered host instances (#10120)
+* Add retry logic to TerminateServiceInstances (#10597)
+* Make host instance restart output less verbose (#10574)
+* Undeploy BRE policy/vocab files in reverse order (#10717)
+* Add WCF-WebHttp XPaths to AdapterXPaths.txt (#10698)
+* Fix issue with WixProjectFile with non-default filename (#10572)
+* Change DeployPDBsToGac default to False to avoid host instance restart (#10577)
+* Merge default install path into MSI vs. generated batch file (#10573)
+* Fail MSI build if DefaultInstallDir value ends in backslash (#10573)
+* Optimize XML in SettingsFileGenerator.xml (#10571)
+* Change default location of settings spreadsheet to main project folder (#10564)
+* Provide enhanced control over AppDomains within BizTalk (#10542)
+* Make PackageComments property optional; remove ProductVersion from MSI product name (#10578)
 
 ### 5.5.100 [Release] (02/26/2014)
 * Refactor SSO code, add retry logic, add unit tests, fix random credential error (#10520)

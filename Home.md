@@ -6,4 +6,4 @@
 
 [Change History](../Change-History)
 
-[Feature List](../Feature-List)
+[Feature List](Feature-List)

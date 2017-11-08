@@ -7,3 +7,5 @@
 [Change History](Change-History)
 
 [Feature List](Feature-List)
+
+[Author Bios](Author-Bios)

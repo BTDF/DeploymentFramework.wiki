@@ -1,4 +1,4 @@
-[[Home]] > [[Tips and Tricks]]
+Wiki: [[Home]] > [[Tips and Tricks]]
 # Requirement
 Most of the time when developing with BizTalk, you want to isolate your dependencies on external systems and services.  So you stub them out to work in a localised way.
 

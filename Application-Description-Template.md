@@ -7,4 +7,4 @@ Add the following to the Deployment.btdfproj file:
 <BizTalkAppDescription>$(ProductName) $(ProductVersion) - Deployed on $([System.DateTime]::Now)</BizTalkAppDescription>
 ```
 # References
-Original Source: http://www.integrationusergroup.com/biztalk-application-lifecycle-management
+* Original Source: http://www.integrationusergroup.com/biztalk-application-lifecycle-management

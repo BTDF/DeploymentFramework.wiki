@@ -5,7 +5,7 @@
 * [[Multiple Environments Settings Files]] - https://biztalkdeployment.codeplex.com/workitem/11090
 
 # Bindings
-* [[Alternative Bindings]] - https://biztalkdeployment.codeplex.com/discussions/226299
+* [[Alternative Bindings]]
 
 # Project Settings
 * [[Switch between 'Local Development' & 'Shared Development' environment settings]] - https://biztalkdeployment.codeplex.com/discussions/353808

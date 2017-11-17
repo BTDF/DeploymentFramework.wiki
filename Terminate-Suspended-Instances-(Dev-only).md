@@ -1,4 +1,4 @@
-[[Home]] > [[Tips and Tricks]]
+Wiki: [[Home]] > [[Tips and Tricks]]
 # Requirement
 I want to automatically terminate instances on deployment, but **only** in development environments.  
 # Solution

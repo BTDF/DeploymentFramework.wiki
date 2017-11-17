@@ -10,4 +10,4 @@
 # Project Settings
 * [[Switch between 'Local Development' and 'Shared Development' environment settings]]
 * [[Application Description Template]]
-* [[Terminate suspended Instances]] - https://biztalkdeployment.codeplex.com/discussions/238744
+* [[Terminate Suspended Instances (Dev only)]]

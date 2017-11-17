@@ -1,3 +1,5 @@
+[[Home]] > [[Tips and Tricks]]
+
 ## Requirements
 
 The Alternative Bindings technique was first described by [Michael Stephenson](http://geekswithblogs.net/michaelstephenson/archive/2009/05/12/132052.aspx) in his testing series of blogs. 

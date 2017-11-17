@@ -1,4 +1,4 @@
-[[Home]] > [[Tips and Tricks]]
+Wiki: [[Home]] > [[Tips and Tricks]]
 # Environment Settings
 * Create empty coloured rows on the spread sheets to group settings.  For example:
   * Receive Locations

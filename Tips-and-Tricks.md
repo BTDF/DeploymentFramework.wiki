@@ -1,5 +1,5 @@
 # Environment Settings
-* [[Inject xmlpreprocessor properties]] e.g. {_machine_name} - https://biztalkdeployment.codeplex.com/discussions/244097
+* [[Inject xmlpreprocessor properties]] e.g. {_machine_name}
 * [[Handle empty values]] - https://biztalkdeployment.codeplex.com/discussions/256899 
 * [[Grouping Settings]]
 * [[Multiple Environments Settings Files]] - https://biztalkdeployment.codeplex.com/workitem/11090

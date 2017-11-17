@@ -1,4 +1,4 @@
-[[Home]] > [[Tips and Tricks]]
+Wiki: [[Home]] > [[Tips and Tricks]]
 ## Requirement
 On your development machine, you want to test an https receive location secured in IIS using a certificate.  If you try using https://**localhost**/Service/MyService.svc you will receive an error such as “SecurityNegotiationException: Could not establish trust relationship for the SSL/TLS secure channel”.  
 

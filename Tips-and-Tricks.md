@@ -1,3 +1,4 @@
+[[Home]]
 # Environment Settings
 * [[Inject xmlpreprocessor properties]] e.g. {_machine_name}
 * [[Best Practices Checklist]]

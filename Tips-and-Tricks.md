@@ -1,7 +1,7 @@
 # Environment Settings
 * [[Inject xmlpreprocessor properties]] e.g. {_machine_name}
 * [[Best Practices Checklist]]
-* [[Multiple Environments Settings Files]] - https://biztalkdeployment.codeplex.com/workitem/11090
+* [[Shared Environments Settings Files]]
 * [[Handle Empty Values]] - https://biztalkdeployment.codeplex.com/discussions/256899
 
 # Bindings

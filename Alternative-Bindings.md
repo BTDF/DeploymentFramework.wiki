@@ -1,4 +1,4 @@
-[[Home]] > [[Tips and Tricks]]
+Wiki: [[Home]] > [[Tips and Tricks]]
 
 ## Requirements
 

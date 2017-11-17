@@ -2,7 +2,6 @@
 * [[Inject xmlpreprocessor properties]] e.g. {_machine_name}
 * [[Best Practices Checklist]]
 * [[Shared Environments Settings Files]]
-* [[Handle Empty Values]] - https://biztalkdeployment.codeplex.com/discussions/256899
 
 # Bindings
 * [[Alternative Bindings]]

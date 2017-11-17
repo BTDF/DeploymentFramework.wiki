@@ -8,4 +8,6 @@
 
 [Feature List](Feature-List)
 
+[[Tips and Tricks]]
+
 [Author Bios](Author-Bios)

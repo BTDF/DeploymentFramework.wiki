@@ -1,7 +1,7 @@
 Wiki: [[Home]]
 * [[Best Practices Checklist]]
 * [[VSTS Release Tasks]]
-* [[TransMock]] Framework integration
+* [[TransMock]] framework integration
 * [[Manage BizTalk360 Alerts during deployment]]
 * [[Inject xmlpreprocessor properties]] into the environment settings spread sheet e.g. {_machine_name}.
 * [[Shared Environments Settings Files]]

@@ -9,8 +9,11 @@ However, every so often, you still need to connect to real developer instances o
 
 # Solution
 The BTDF environments spread sheet out-of-the-box gives you two environments:
-•Local Development - Exported_LocalSettings.xml -> Work in a localised environment - external systems are stubbed. 
-•Shared Development - Exported_DevSettings.xml -> Work with service developers - point to their developer service instances. 
+
+| Environments | Purpose|
+| --- | --- |
+| Local Development | Work in a localised environment - external systems are stubbed. | 
+| Shared Development | Work with client\service developers - point to their developer endpoint instances. |
 
 In order to switch between the two environments, add the following to your .btdfproj file.
 ```

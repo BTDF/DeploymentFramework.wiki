@@ -1,6 +1,6 @@
 Wiki: [[Home]] > [[Tips and Tricks]]
 # Requirement
-Most of the time when developing with BizTalk, you want to isolate your dependencies on external systems and services.  So you stub them out to work in a localised way.
+Most of the time when developing with BizTalk, you want to [isolate your dependencies on external systems and services](http://geekswithblogs.net/michaelstephenson/archive/2009/05/12/132052.aspx).  So you stub them out to work in a localised way.
 
 However, every so often, you still need to connect to real developer instances of the source and target endpoints\services.  For example, you may need to:
 * (Re)generate a schema.
@@ -10,7 +10,7 @@ However, every so often, you still need to connect to real developer instances o
 # Solution
 The BTDF environments spread sheet out-of-the-box gives you two environments:
 
-| Environments | Purpose|
+| Environment | Purpose |
 | --- | --- |
 | Local Development | Work in a localised environment - external systems are stubbed. | 
 | Shared Development | Work with client\service developers - point to their developer endpoint instances. |
@@ -22,4 +22,5 @@ In order to switch between the two environments, add the following to your .btdf
 ```
 
 # References
-Original Source: https://biztalkdeployment.codeplex.com/discussions/353808
+* Original Source: https://biztalkdeployment.codeplex.com/discussions/353808
+* Dealing with external systems/dependencies: http://geekswithblogs.net/michaelstephenson/archive/2009/05/12/132052.aspx

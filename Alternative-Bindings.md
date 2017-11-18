@@ -10,7 +10,7 @@ Add XmlPreprocess syntax as follows to the PortBindingsMaster.xml file
 
 ```
 <!-- #ifdef _xml_preprocess -->
-   ... rest of bindings file ....
+   ... Rest of bindings file. All ${ReplacementTokens} must be wrapped within xml pre-processor.
 <!-- #endif -->
 <!-- #if GetProperty("Environment")=="Local Development" -->
    <TransportTypeData>...${Setting1}...</TransportTypeData>
@@ -19,19 +19,20 @@ Add XmlPreprocess syntax as follows to the PortBindingsMaster.xml file
    <TransportTypeData>...${Setting1}...</TransportTypeData>
 <!-- #endif -->
 <!-- #ifdef _xml_preprocess -->
-   ... rest of bindings file ....
+   ... Rest of bindings file. All ${ReplacementTokens} must be wrapped within xml pre-processor.
 <!-- #endif -->
 ```
 
 Note: I could not get this to work using #else syntax.  It would not substitute the ${MySetting2} tag.  Instead, I have used two #if statements. 
 
 # Guidance
-* Try to replace the minimum amount of configuration so that as much of the port bindings are included in your tests. e.g. Replace just the WCF Bindings in the TransportTypeData field rather than the whole send port.
-* Instead of using alternative bindings for a pipeline (e.g. to remove a custom encoder), try using the "opt-in" pattern for a pipeline to include an IsEnabled property.  This pipeline component can then be disabled in development more easily a standard Environment Setting token, rather than introducing the technique above.
-* Also see [[TransMock]] for an alternative approach to Alternative Bindings.  It should be said that this framework mocks out all the application receive locations and send ports.  As such, you are only testing routing rules not any of the send port or receive location settings.
+* Try to replace the minimum amount of configuration so that as much of the target port bindings are included in your tests. e.g. Replace just the WCF Bindings in the TransportTypeData field rather than the whole send port.
+* Check you need to introduce the technique above.  Sometimes there is a more simple way.  For example, if you need to disable a custom pipeline component, try using the "opt-in" pattern by including an IsEnabled property.  This pipeline component can then be disabled more easily using a standard replacement token.
+* Also see [[TransMock]] for an alternative approach to Alternative Bindings.  In this framework, the Mockifier replaces the actual adapter configuration in receive locations and send ports that are marked for mocking in the binding file.
 
 # References
 * Original Source: https://biztalkdeployment.codeplex.com/discussions/226299
 * XmlPreprocessor: http://xmlpreprocess.sourceforge.net
 * Alternative Bindings technique: http://geekswithblogs.net/michaelstephenson/archive/2009/05/12/132052.aspx.
+* TransMock: https://transmock.codeplex.com
 

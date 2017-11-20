@@ -41,17 +41,19 @@
 * Start app after restarting host instances; deploy SSO much earlier (#10996)
 
 ### 6.0.100 [Beta 1] (09/10/2014)
-* Remove support for BizTalk 2006-2009 (#10535)
 * Modernize code for MSBuild 4.0; enable support for 64-bit MSBuild (#10544, #10545)
 * Allow use of properties from settings spreadsheet in any PropertyGroup or ItemGroup, eliminating MSBuild order-of-evaluation problems (#10541)
-* Rewrite IIS deployment functionality (#10546)
 * Start app after restarting host instances; enable granular control over app start/stop (#10565; #10562)
-* Add IIS sample application (#10546)
 * Add a Visual Studio menu item to decode port bindings file (ElementTunnel decode) (#9331)
-* Remove dependency on SDC.Tasks DLL (#10559)
-* Documentation updates (#10618)
 * Break MSI Redist target into multiple targets
 * Install BizTalkDeploymentFramework.ServerExecute.targets to same location as other targets (#10585)
+
+**The following changes are also included in v5.7:**
+
+* Remove support for BizTalk 2006-2009 (#10535)
+* Rewrite IIS deployment functionality (#10546)
+* Add IIS sample application (#10546)
+* Remove dependency on SDC.Tasks DLL (#10559)
 
 **The following changes are also included in v5.6:**
 

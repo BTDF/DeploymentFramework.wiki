@@ -4,8 +4,6 @@
 
 [v5.0 Release Notes](v5.0-Release-Notes)
 
-[Change History](Change-History)
-
 [Feature List](Feature-List)
 
 [[Tips and Tricks]]
